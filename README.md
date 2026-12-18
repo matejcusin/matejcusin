@@ -26,13 +26,5 @@
 
 ---
 
-### 📊 Moja statistika na GitHubu
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=TVOJE_UPORABNISKO_IME&show_icons=true&theme=dark&hide_border=false" alt="Matejeva statistika" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TVOJE_UPORABNISKO_IME&layout=compact&theme=dark&hide_border=false" alt="Najpogostejši jeziki" height="150" />
-</p>
-
----
 
 📫 **Najdeš me na:** [GitHub profilu](https://github.com/TVOJE_UPORABNISKO_IME)
