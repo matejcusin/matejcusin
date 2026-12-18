@@ -27,4 +27,4 @@
 ---
 
 
-📫 **Najdeš me na:** [GitHub profilu](https://github.com/TVOJE_UPORABNISKO_IME)
+📫 **gmail:** [matej.cusin@tscng.org](mailto:matej.cusin@tscng.org)
